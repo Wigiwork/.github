@@ -10,3 +10,9 @@ Wigiwork helps employers find technical talent and gives professionals control o
 The [research index](https://wigiwork.github.io/) brings the publications together. The compensation dataset is archived on [Zenodo](https://doi.org/10.5281/zenodo.24643471).
 
 [Wigiwork](https://wigiwork.com/) · [Hire tech talent](https://wigiwork.com/hire-tech-talent) · [Browse tech talent](https://wigiwork.com/browse-tech-talent)
+
+
+## Kaggle
+
+- [Wigiwork Inc. PBC on Kaggle](https://www.kaggle.com/organizations/wigiwork-inc-pbc)
+- [2026 European, UK & US Tech, AI & Fintech Rates](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates)
