@@ -16,3 +16,23 @@ The [research index](https://wigiwork.github.io/) brings the publications togeth
 
 - [Wigiwork Inc. PBC on Kaggle](https://www.kaggle.com/organizations/wigiwork-inc-pbc)
 - [2026 European, UK & US Tech, AI & Fintech Rates](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates)
+
+## Open Datasets (CC BY 4.0)
+
+| Open dataset | Zenodo DOI | Kaggle | Hugging Face |
+| --- | --- | --- | --- |
+| Regional engineering compensation ranges | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643471.svg)](https://doi.org/10.5281/zenodo.24643471) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-remote-tech-ai-fintech-compensation-benchmarks) |
+| 104-role taxonomy and compensation | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25037513.svg)](https://doi.org/10.5281/zenodo.25037513) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-global-104-tech-roles-compensation-taxonomy) |
+| Hiring funnel velocity and response | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386254.svg)](https://doi.org/10.5281/zenodo.25386254) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-hiring-funnel-and-response-benchmarks) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-technical-recruiting-funnel-velocity-benchmarks) |
+
+## Wigi IQ Labs™ Engineering & Hiring Research
+
+[Wigi IQ Labs engineering research hub](https://wigiwork.com/insights)
+
+- [2026 tech hiring salary and response benchmarks](https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks)
+- [Direct hiring and agency markups](https://wigiwork.com/insights/direct-hiring-vs-agency-markups)
+- [US versus European engineering rates](https://wigiwork.com/insights/engineering-rates-us-vs-european-b2b)
+- [Why Boolean recruiting broke in 2026](https://wigiwork.com/insights/why-boolean-recruiting-broke)
+- [AI and LLM engineer rates](https://wigiwork.com/insights/ai-llm-engineer-rates-2026)
+- [Cloud, security and fintech rates](https://wigiwork.com/insights/cloud-security-fintech-rates-2026)
+- [Open-weight inference engineering hiring](https://wigiwork.com/insights/open-weight-llms-inference-engineer-hiring)
